@@ -1,10 +1,10 @@
 version: "3.9"
 
 services:
-  # Placeholder services - replace with real images and build contexts.
   api:
-    image: <to-be-defined>
-  dashboard:
-    image: <to-be-defined>
-  dbt:
-    image: <to-be-defined>
+    build: ./apps/api
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    volumes:
+      - ./apps/api:/code
+    ports:
+      - "8000:8000"
