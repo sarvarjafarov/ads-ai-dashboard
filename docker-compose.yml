@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  # Placeholder services - replace with real images and build contexts.
+  api:
+    image: <to-be-defined>
+  dashboard:
+    image: <to-be-defined>
+  dbt:
+    image: <to-be-defined>
